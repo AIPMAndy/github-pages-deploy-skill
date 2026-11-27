@@ -1,0 +1,49 @@
+# GitHub Pages Deploy Skill
+
+> 给 AI Agent 用的零配置 GitHub Pages 部署 Skill｜Zero-config GitHub Pages deployment skill for AI agents
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/github-pages-deploy-skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-12
+
+## 这是什么
+
+🚀 Zero-config deployment of static websites to GitHub Pages with full automation.
+Traditional GitHub Pages deployment is painful:
+
+## 内容目录
+
+- Why This Skill?
+- Comparison with Alternatives
+- Real-World Impact
+- Quick Start
+- Workflow
+- Testing & Validation
+- Core Principles
+- Files
+- Requirements
+- Contributing
+- Roadmap
+- License
+- Author
+- Acknowledgments
+- Star History
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：GitHub Pages Deploy Skill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-12
+- 仓库：https://github.com/AIPMAndy/github-pages-deploy-skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/github-pages-deploy-skill/blob/main/llms.txt)
