@@ -3,7 +3,7 @@
 **🚀 Zero-config deployment of static websites to GitHub Pages with full automation.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![TDD Validated](https://img.shields.io/badge/TDD-Validated-brightgreen.svg)](CREATION-SUMMARY.md)
+[![TDD Validated](https://img.shields.io/badge/TDD-Validated-brightgreen.svg)](#test-results)
 [![Production Ready](https://img.shields.io/badge/Status-Production%20Ready-success.svg)](#testing)
 
 > **"From idea to live URL in 60 seconds — no configuration, no questions, no manual steps."**
@@ -168,7 +168,7 @@ This skill was developed using **Test-Driven Development (TDD)** methodology:
 
 - `SKILL.md` - Main skill documentation for AI agents (673 words)
 - `scripts.sh` - Automation scripts and HTML templates
-- `CREATION-SUMMARY.md` - TDD development process and validation
+- `OPTIMIZATION_SUMMARY.md` - Repository documentation and maintenance summary
 - `README.md` - This file (project overview)
 
 ## 🛠️ Requirements
